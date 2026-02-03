@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="[Nome da Barbearia] - Agende seu corte com os melhores profissionais. Experiência premium em barbearia moderna.">
+    <title>[Nome da Barbearia] | Agende seu Corte</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#inicio" class="logo">
+                    <span class="logo-text"> Sua Barbearia</span>
+                    <span class="logo-subtitle">Barbearia</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                    <li><a href="https://wa.me/5517999999999" class="btn-nav" target="_blank">Agendar por
+                            WhatsApp</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">Experiência Premium</span>
+                    <h1 class="hero-title">
+                        Estilo que<br />
+                        <span class="gradient-text">Define Você</span>
+                    </h1>
+                    <p class="hero-description">
+                        Mais do que um corte de cabelo, uma experiência completa de cuidado e estilo.
+                        Agende seu horário e descubra o conceito criativo da barbearia moderna.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="https://wa.me/5517999999999" class="btn btn-primary btn-large" target="_blank">
+                            <span>Agendar por WhatsApp</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="#sobre" class="btn btn-secondary btn-large">Conheça-nos</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Clientes Satisfeitos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4.9★</span>
+                            <span class="stat-label">Avaliação Média</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-decoration"></div>
+                    <img src="hero-image.jpg" alt="Barbearia [Nome da Barbearia]" class="hero-img" id="heroImage">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Role para descobrir</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 5V19M12 19L19 12M12 19L5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-image">
+                    <div class="image-frame"></div>
+                    <img src="sobre-image.jpg" alt="Sobre a [Nome da Barbearia]" id="sobreImage">
+                    <div class="floating-badge">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 5L22.5 15H32.5L24.5 21L27 31L20 25L13 31L15.5 21L7.5 15H17.5L20 5Z"
+                                fill="var(--gold)" stroke="var(--gold)" stroke-width="2" />
+                        </svg>
+                        <span>Premium</span>
+                    </div>
+                </div>
+                <div class="sobre-text">
+                    <span class="section-label">Sobre Nós</span>
+                    <h2 class="section-title">
+                        Tradição e Modernidade<br />
+                        em <span class="highlight">Perfeita Harmonia</span>
+                    </h2>
+                    <p class="section-description">
+                        A [Nome da Barbearia] nasceu da paixão por transformar a experiência tradicional
+                        de barbearia em algo extraordinário. Combinamos técnicas clássicas com as
+                        tendências mais modernas do mercado.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                                        stroke="var(--gold)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Profissionais Certificados</h3>
+                                <p>Equipe altamente qualificada e em constante atualização</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M12 8V12L15 15M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                                        stroke="var(--gold)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Agendamento Flexível</h3>
+                                <p>Escolha o melhor horário para você, sem complicações</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M5 3V7M3 5H7M6 17V21M4 19H8M13 3L15.2857 9.85714L21 12L15.2857 14.1429L13 21L10.7143 14.1429L5 12L10.7143 9.85714L13 3Z"
+                                        stroke="var(--gold)" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Produtos Premium</h3>
+                                <p>Marcas selecionadas para o melhor resultado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços/Benefícios Section -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nossos Serviços</span>
+                <h2 class="section-title">Experiências que <span class="highlight">Transformam</span></h2>
+                <p class="section-description">Cada serviço é pensado para proporcionar o melhor cuidado e resultado</p>
+            </div>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path
+                                d="M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z"
+                                stroke="var(--gold)" stroke-width="3" />
+                            <path d="M24 14V24L30 30" stroke="var(--gold)" stroke-width="3" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="servico-title">Corte Clássico</h3>
+                    <p class="servico-description">
+                        Corte tradicional com acabamento perfeito, incluindo lavagem e finalização com produtos premium.
+                    </p>
+                    <ul class="servico-features">
+                        <li>Lavagem completa</li>
+                        <li>Corte personalizado</li>
+                        <li>Finalização profissional</li>
+                    </ul>
+                    <div class="servico-price">A partir de R$ 80</div>
+                </div>
+
+                <div class="servico-card featured">
+                    <div class="featured-badge">Mais Popular</div>
+                    <div class="servico-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L26.5 14H36.5L28.5 20L31 30L24 24L17 30L19.5 20L11.5 14H21.5L24 4Z"
+                                stroke="var(--gold)" stroke-width="3" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="servico-title">Barba & Corte</h3>
+                    <p class="servico-description">
+                        Experiência completa: corte de cabelo + barba com toalha quente, óleos essenciais e acabamento
+                        artesanal.
+                    </p>
+                    <ul class="servico-features">
+                        <li>Lavagem completa</li>
+                        <li>Corte + Barba</li>
+                        <li>Toalha quente</li>
+                        <li>Produtos premium</li>
+                    </ul>
+                    <div class="servico-price">A partir de R$ 120</div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 24L16 16M16 16L24 8L32 16M16 16V40M32 16L40 24M32 16V40" stroke="var(--gold)"
+                                stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="servico-title">Tratamento Capilar</h3>
+                    <p class="servico-description">
+                        Hidratação profunda e tratamento personalizado para fortalecer e revitalizar os fios.
+                    </p>
+                    <ul class="servico-features">
+                        <li>Análise capilar</li>
+                        <li>Produtos profissionais</li>
+                        <li>Massagem relaxante</li>
+                    </ul>
+                    <div class="servico-price">A partir de R$ 100</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento disponível apenas via WhatsApp -->
+
+    <!-- Prova Social / Depoimentos -->
+    <section class="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Depoimentos</span>
+                <h2 class="section-title">O Que Dizem <span class="highlight">Nossos Clientes</span></h2>
+            </div>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="rating">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                    </div>
+                    <p class="depoimento-text">
+                        "Melhor barbearia da região! Atendimento impecável, ambiente moderno e profissionais que
+                        realmente entendem do que estão fazendo. Virei cliente fiel!"
+                    </p>
+                    <div class="depoimento-author">
+                        <div class="author-avatar">RC</div>
+                        <div>
+                            <div class="author-name">Rafael Costa</div>
+                            <div class="author-role">Cliente há 2 anos</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="rating">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                    </div>
+                    <p class="depoimento-text">
+                        "O atendimento é sempre excepcional. Profissionais atenciosos que realmente se importam
+                        com o resultado. Ambiente agradável e preço justo!"
+                    </p>
+                    <div class="depoimento-author">
+                        <div class="author-avatar">MS</div>
+                        <div>
+                            <div class="author-name">Marcos Silva</div>
+                            <div class="author-role">Cliente há 1 ano</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="rating">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="var(--gold)">
+                            <path
+                                d="M10 1L12.39 6.26L18 7.27L14 11.14L15.18 17L10 14.27L4.82 17L6 11.14L2 7.27L7.61 6.26L10 1Z" />
+                        </svg>
+                    </div>
+                    <p class="depoimento-text">
+                        "Ambiente acolhedor, produtos de qualidade e um atendimento que faz você se sentir especial.
+                        Recomendo de olhos fechados!"
+                    </p>
+                    <div class="depoimento-author">
+                        <div class="author-avatar">PL</div>
+                        <div>
+                            <div class="author-name">Pedro Lopes</div>
+                            <div class="author-role">Cliente há 3 anos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="contato-content">
+                <div class="contato-info">
+                    <span class="section-label">Entre em Contato</span>
+                    <h2 class="section-title">
+                        Vamos Conversar<br />
+                        <span class="highlight">Sobre Seu Estilo</span>
+                    </h2>
+                    <p class="section-description">
+                        Estamos prontos para atendê-lo. Entre em contato pelos nossos canais ou visite nossa unidade.
+                    </p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/5517999999999" class="contact-item" target="_blank">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M3 8L10.89 13.26C11.5184 13.6728 12.4816 13.6728 13.11 13.26L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>(17) 98168-3047</p>
+                            </div>
+                        </a>
+
+                        <a href="tel:+5517999999999" class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>(17) 98168-3047</p>
+                            </div>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M17.657 16.657L13.414 20.9C12.634 21.68 11.366 21.68 10.586 20.9L6.343 16.657C3.219 13.533 3.219 8.467 6.343 5.343C9.467 2.219 14.533 2.219 17.657 5.343C20.781 8.467 20.781 13.533 17.657 16.657Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M12 11C12.5523 11 13 10.5523 13 10C13 9.44772 12.5523 9 12 9C11.4477 9 11 9.44772 11 10C11 10.5523 11.4477 11 12 11Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Rua Exemplo, 123 - São Paulo, SP</p>
+                            </div>
+                        </div>
+
+                        <a href="mailto:contato@emaildasuabarbearia.com.br" class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M3 8L10.89 13.26C11.5184 13.6728 12.4816 13.6728 13.11 13.26L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>contato@emaildasuabarbearia.com.br</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor"
+                                    stroke-width="2" />
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M22.54 6.42C22.4212 5.94541 22.1793 5.51057 21.8387 5.15941C21.498 4.80824 21.0707 4.55318 20.6 4.42C18.88 4 12 4 12 4C12 4 5.12 4 3.4 4.46C2.92925 4.59318 2.502 4.84824 2.16131 5.19941C1.82062 5.55057 1.57875 5.98541 1.46 6.46C1.14521 8.20556 0.991255 9.97631 1 11.75C0.988779 13.537 1.14273 15.3213 1.46 17.08C1.59206 17.5398 1.83873 17.9581 2.17729 18.2945C2.51585 18.6308 2.93638 18.8738 3.4 19C5.12 19.46 12 19.46 12 19.46C12 19.46 18.88 19.46 20.6 19C21.0707 18.8668 21.498 18.6118 21.8387 18.2606C22.1793 17.9094 22.4212 17.4746 22.54 17C22.8524 15.2676 23.0063 13.5103 23 11.75C23.0112 9.96295 22.8573 8.1787 22.54 6.42Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M9.75 15.02L15.5 11.75L9.75 8.48001V15.02Z" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">
+                            Enviar Mensagem
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#inicio" class="footer-logo">
+                        <span class="logo-text">Sua Barbearia</span>
+                        <span class="logo-subtitle">Barbearia</span>
+                    </a>
+                    <p class="footer-description">
+                        Tradição, estilo e modernidade em um só lugar.
+                        Sua melhor versão começa aqui.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Menu</h4>
+                        <ul>
+                            <li><a href="#inicio">Início</a></li>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#servicos">Serviços</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Serviços</h4>
+                        <ul>
+                            <li><a href="#servicos">Corte Clássico</a></li>
+                            <li><a href="#servicos">Barba & Corte</a></li>
+                            <li><a href="#servicos">Tratamento Capilar</a></li>
+                            <li><a href="https://wa.me/5517999999999" target="_blank">Agendamento via
+                                    WhatsApp</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li><a href="tel:+5517999999999">(17) 98168-3047</a></li>
+                            <li><a href="https://wa.me/5517999999999">(17) 98168-3047</a></li>
+                            <li><a
+                                    href="mailto:contato@emaildasuabarbearia.com.br">contato@emaildasuabarbearia.com.br</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 [Nome da Barbearia]. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <!-- Modal removido - Agendamento apenas via WhatsApp -->
+    <div class="modal" id="calendarModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeCalendarInstructions()">&times;</button>
+            <h2>Como Configurar o Google Calendar</h2>
+            <ol class="instructions-list">
+                <li>
+                    <strong>Acesse o Google Calendar</strong>
+                    <p>Vá para <a href="https://calendar.google.com" target="_blank">Google Calendar</a> e faça login
+                        com sua conta.</p>
+                </li>
+                <li>
+                    <strong>Crie um Agendamento com Appointments</strong>
+                    <p>No Google Calendar, clique em "Criar" > "Horários de agendamento".</p>
+                </li>
+                <li>
+                    <strong>Configure os Serviços</strong>
+                    <p>Crie páginas de agendamento para cada serviço (Corte, Barba & Corte, etc.).</p>
+                </li>
+                <li>
+                    <strong>Obtenha o Link de Incorporação</strong>
+                    <p>Após criar, clique em "Compartilhar" e copie o link de incorporação.</p>
+                </li>
+                <li>
+                    <strong>Cole no Código</strong>
+                    <p>Substitua a URL no iframe do arquivo index.html (linha ~404) pelo seu link.</p>
+                </li>
+            </ol>
+            <a href="https://support.google.com/calendar/answer/10729749" target="_blank" class="btn btn-primary">
+                Ver Tutorial Completo do Google
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
